@@ -1,0 +1,148 @@
+body {
+    background-color: white;
+}
+.header {
+    display: flex;
+    gap: 50px;
+    justify-content: space-between;
+    align-items: center;
+    width: 97%;
+    padding: 10px 20px;
+    position: fixed;
+    z-index: 100;
+    background-color: white;
+}
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+.logo i {
+    font-size: 30px;
+    color: red;
+}
+.header-gauche {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+.header-centre {
+    display: flex;
+    gap: 0;
+    align-items: center;
+}
+.btn-connexion {
+    font-size: 16px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    border: none;
+    color: rgb(13, 13, 83);
+}
+.fa-ellipsis-vertical {
+    font-size: 18px;
+    padding: 5px;
+}
+.header-centre input {
+    width: 400px;
+    padding: 8px 15px;
+    border-radius: 20px 0 0 20px;
+    border: 1px solid #555;
+    color: black;
+    background-color: white;
+    font-size: 14px;
+}
+.header-centre button {
+    padding: 8px 15px;
+    border-radius: 0 20px 20px 0;
+    border: 1px solid #555;
+    border-left: none;
+    color: white;
+}
+.header-droite {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.sidebar {
+    flex-direction: column;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    width: 120px;
+    height: 100%;
+    position: fixed;
+    top: 60px;
+    padding-top: 20px;
+    z-index: 99;
+    margin-top: 70px;
+}
+.sidebar-items {
+    justify-content: center;
+    flex-direction: column;
+    display: flex;
+    gap: 5px;
+    border-radius: 10px;
+    width: 80px;
+    padding: 10px 5px;
+    font-size: 15px;
+}
+.sidebar-items span {
+    font-size: 14px;
+}
+.sidebar-items i {
+    font-size: 24px;
+}
+.sidebar-items:hover {
+    color: #aaa;
+}
+.contenu-principal {
+    margin-left: 100px;
+    margin-top: 70px;
+    padding: 20px;
+}
+.homes {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 20px;
+    margin-top: 70px;
+}
+.home-principal {
+    background-color: black;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 8px;
+    border: none;
+}
+
+.home {
+    padding: 8px 15px;
+    border-radius: 8px;
+    border: none;
+    background-color: rgb(204, 204, 204);
+    color: black;
+    font-size: 14px;
+    cursor: pointer;
+}
+video {
+    border-radius: 15px;
+    width: 300px;
+    height: 150px;
+
+}
+.carte-video {
+    border-radius: 15px;
+    background-color: #f0ebebd2;
+    margin-top: 40px;
+}
+.ranger1 {
+    display: flex;
+    margin-left: 15%;
+    gap: 50px;
+}
+.ranger2{
+     display: flex;
+    margin-left: 15%;
+    gap: 50px;
+}

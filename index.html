@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projet Youtube</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="header">
+        <div class="header-gauche">
+
+            <i class="fa-solid fa-list"></i><br>
+
+            <span class="logo">
+                <i class="fa-brands fa-youtube" style="color: red;"></i>
+                YouTube
+            </span>
+        </div>
+        <div class="header-centre">
+            <input type="text" placeholder="Rechercher">
+            <button><i class="fa solid fa-search" style="color: black;"></i></button>
+            <i class="fa solid fa-microphone"></i>
+        </div>
+
+        <div class="header-d roite">
+            <i class="fa-solid fa-ellipsis-vertical"></i>
+            <button class="btn-connexion">
+                <i class="fa solid fa-circle-user"></i>
+                Se connecter
+            </button>
+        </div>
+    </div>
+    <div class="sidebar">
+        <div class="sidebar-items actif">
+            <i class="fa-solid fa-house"></i>
+            <span>Accueil</span>
+        </div>
+        <div class="sidebar-items">
+            <i class="fa-solid fa-video"></i>
+            <span>Shorts</span>
+        </div>
+        <div class="sidebar-items">
+            <i class="fa-solid fa-tv"></i>
+            <span>Abonnements</span>
+        </div>
+        <div class="sidebar-items">
+            <i class="fa-solid fa-circle-user"></i>
+            <span>Vous</span>
+        </div>
+    </div>
+
+    <main class="contenu-principal">
+        <div class="homes">
+            <button class="home-principal">Tous</button>
+            <button class="home">Séries télévisées</button>
+            <button class="home">Podcasts</button>
+            <button class="home">En direct</button>
+            <button class="home">Récitations</button>
+            <button class="home">CAN</button>
+            <button class="home">Ligue des champions de l'UEFA</button>
+            <button class="home">C</button>
+            <button class="home">Type</button>
+        </div>
+    </main>
+    <div class="videos">
+        <div class="ranger1">
+            <div class="carte-video">
+                <div class="th">
+                    <video controls>
+                        <source src="lamborghinivideo.mp4" type="video/mp4">
+                        Votre navigateur ne supporte pas la video.
+                    </video>
+                    <span class="duree"></span>
+                </div>
+                <div class="info-video">
+                    <div class="avatar">
+                        <div class="detail">
+                            <p class="titre">BMW</p>
+                            <p class="chaine">bmw_sports
+                                <i class="fa-solid fa-circle-cheek"></i>
+                            </p>
+                            <p class="vieuw">700k vues . il y'a 1 an</p>
+                        </div>
+                        <i class="fa-solid fa-ellipsis"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="carte-video">
+                <div class="th">
+                    <video controls>
+                        <source src="FRANC.mp4" type="video/mp4">
+                        Votre navigateur ne supporte pas la video.
+                    </video>
+                    <span class="duree"></span>
+                </div>
+                <div class="info-video">
+                    <div class="avatar">
+                        <div class="detail">
+                            <p class="titre">Qui arretera Franc</p>
+                            <p class="chaine">LutteTV
+                                <i class="fa-solid fa-circle-cheek"></i>
+                            </p>
+                            <p class="vieuw">150k vues . il y a 12 heures</p>
+                        </div>
+                        <i class="fa-solid fa-ellipsis"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="carte-video">
+                <div class="th">
+                    <video controls>
+                        <source src="campeones.mp4" type="video/mp4">
+                        Votre navigateur ne supporte pas la video.
+                    </video>
+                    <span class="duree"></span>
+                </div>
+                <div class="info-video">
+                    <div class="avatar">
+                        <div class="detail">
+                            <p class="titre">Barca Campeones 2025</p>
+                            <p class="chaine">LaLiga
+                                <i class="fa-solid fa-circle-cheek"></i>
+                            </p>
+                            <p class="vieuw">1m vues . il y a 5 mois</p>
+                        </div>
+                        <i class="fa-solid fa-ellipsis"></i>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="ranger2">
+            <div class="carte-video">
+                <div class="th">
+                    <video controls>
+                        <source src="capitale.mp4" type="video/mp4">
+                        Votre navigateur ne supporte pas la video.
+                    </video>
+                    <span class="duree"></span>
+                </div>
+                <div class="info-video">
+                    <div class="avatar">
+                        <div class="detail">
+                            <p class="titre">Capitale</p>
+                            <p class="chaine">BM AUDIOVISUEL
+                                <i class="fa-solid fa-circle-cheek"></i>
+                            </p>
+                            <p class="vieuw">100k vues . il y a 3 jours</p>
+                        </div>
+                        <i class="fa-solid fa-ellipsis"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="carte-video">
+                <div class="th">
+                    <video controls>
+                        <source src="gavi.mp4" type="video/mp4">
+                        Votre navigateur ne supporte pas la video.
+                    </video>
+                    <span class="duree"></span>
+                </div>
+                <div class="info-video">
+                    <div class="avatar">
+                        <div class="detail">
+                            <p class="titre">Pablo Gavi is Back</p>
+                            <p class="chaine">CANAL+
+                                <i class="fa-solid fa-circle-cheek"></i>
+                            </p>
+                            <p class="vieuw">400k vues . il y a 25 minutes</p>
+                        </div>
+                        <i class="fa-solid fa-ellipsis"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="carte-video">
+                <div class="th">
+                    <video controls>
+                        <source src="ASCJARAAF.mp4" type="video/mp4">
+                        Votre navigateur ne supporte pas la video.
+                    </video>
+                    <span class="duree"></span>
+                </div>
+                <div class="info-video">
+                    <div class="avatar">
+                        <div class="detail">
+                            <p c    ²lass="titre">ASC JARAAF DE DAKAR</p>
+                            <p class="chaine">RTS 1
+                                <i class="fa-solid fa-circle-cheek"></i>
+                            </p>
+                            <p class="vieuw">12k vues . il y a 12 heures</p>
+                        </div>
+                        <i class="fa-solid fa-ellipsis"></i>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
